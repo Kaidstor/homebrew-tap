@@ -18,25 +18,25 @@ cask "sec" do
     end
   end
 
-  version "1.4.0"
+  version "1.5.0"
 
   on_macos do
     on_arm do
-      sha256 "eee598b7fc8845d3c23227a3019c175acbb4040211b54885a773ceda8d45d737"
+      sha256 "de3e1957e9773d974343cd78b2114253b21535b31d2e4bbb3b27ff87b2ead42e"
       url "https://github.com/Kaidstor/sec/releases/download/v#{version}/sec_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "824790aaef62850e27ec3c596016a067f176683b7a36c6f4b4096c69c9b807a7"
+      sha256 "205d7f79886d3b65fb314a8051ea58d28b03d6b2c99eb4b602d62a1fee874af0"
       url "https://github.com/Kaidstor/sec/releases/download/v#{version}/sec_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "88acdb1102bf92ac0f32b4ba1745d812c54eb0208f6b5cd70ee89f0bff8cb0cf"
+      sha256 "398ed3370d7ad870675de89f3073cdf94339bf69c07a0cc32ca67af43c3b6973"
       url "https://github.com/Kaidstor/sec/releases/download/v#{version}/sec_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8e393335a8e74b207566d5a533ef940cfdb66474644a3f22a858dae40f1d2cb2"
+      sha256 "33c796d263911e850c1d276173975633ba4c58b4dc8b4d129d2a23d84dd6f0fd"
       url "https://github.com/Kaidstor/sec/releases/download/v#{version}/sec_#{version}_linux_amd64.tar.gz"
     end
   end
