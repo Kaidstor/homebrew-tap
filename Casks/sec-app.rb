@@ -1,6 +1,6 @@
 cask "sec-app" do
-  version "1.6.0"
-  sha256 "80bcfe3a4aedbb301098905b6743659e49e60aa98104625c451408a7eb05f39c"
+  version "1.7.0"
+  sha256 "0e87ca73827445d427b21632820251db32d44d4b324d9a277dc231139055cac2"
 
   url "https://github.com/Kaidstor/sec/releases/download/app-v#{version}/sec-app_#{version}_darwin-aarch64.dmg"
   name "sec"
