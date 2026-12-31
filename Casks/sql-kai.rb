@@ -1,6 +1,6 @@
 cask "sql-kai" do
-  version "1.35.0"
-  sha256 "f08e5eb81b635911bde97dd59c86ede52ceff02b7be3d71be067cdf82555ba35"
+  version "1.36.0"
+  sha256 "cee85d8a59fd7158d82fcff70be7eacfa24dbc08bcb2f18038ece68da1a1d930"
 
   url "https://github.com/Kaidstor/sql-kai/releases/download/v#{version}/sql-kai_#{version}_darwin-aarch64.dmg"
   name "sql-kai"
