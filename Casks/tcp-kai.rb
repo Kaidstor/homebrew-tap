@@ -1,6 +1,6 @@
 cask "tcp-kai" do
-  version "1.5.4"
-  sha256 "0fda9c29aad047b60568c8c07ead1f601904aa96f9ada4003b3c313bd9ed33d8"
+  version "1.6.0"
+  sha256 "6619559b0535ea67ab3bf8845ed12dea1748bb1ed4418db132b4a32d3963aff5"
 
   url "https://github.com/Kaidstor/tcp-kai/releases/download/v#{version}/tcp-kai_#{version}_darwin-aarch64.dmg"
   name "tcp-kai"
